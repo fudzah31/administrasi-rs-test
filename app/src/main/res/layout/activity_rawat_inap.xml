@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main"
+    android:background="@drawable/wp"
+    tools:context="com.example.administrasirs.RawatInapActivity">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolnap"
+        android:layout_width="0dp"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#03A9F4"
+        app:title="Rawat Inap"
+        app:titleTextAppearance="@style/TextAppearance.AppCompat.Widget.ActionBar.Title"
+        app:titleTextColor="#FFFFFF"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+
+    <!-- Search Bar -->
+    <EditText
+        android:id="@+id/CarRu"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="8dp"
+        android:background="@drawable/search_xml"
+        android:hint="Cari Ruangan"
+        android:paddingHorizontal="12dp"
+        android:minHeight="48dp"
+        android:imeOptions="actionSearch"
+        android:inputType="text"
+        app:layout_constraintEnd_toStartOf="@id/btnnap"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolnap"
+        app:layout_constraintWidth_percent="0.8" />
+
+    <!-- Search Button -->
+    <ImageView
+        android:id="@+id/btnnap"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="16dp"
+        android:src="@drawable/search"
+        android:background="@android:color/transparent"
+        android:contentDescription="Tombol pencarian"
+        app:layout_constraintTop_toTopOf="@id/CarRu"
+        app:layout_constraintBottom_toBottomOf="@id/CarRu"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- ListView untuk menampilkan daftar pasien -->
+    <ListView
+        android:id="@+id/ListRinap"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:divider="@android:color/darker_gray"
+        android:dividerHeight="1dp"
+        android:padding="8dp"
+        android:clipToPadding="false"
+        app:layout_constraintTop_toBottomOf="@id/CarRu"
+        app:layout_constraintBottom_toTopOf="@id/adnap"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Floating Action Button -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/adnap"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_margin="16dp"
+        android:src="@drawable/baseline_add_24"
+        android:backgroundTint="@android:color/holo_blue_dark"
+        android:contentDescription="Tambah Rinap baru"
+        app:elevation="6dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

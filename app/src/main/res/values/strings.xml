@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Administrasi RS</string>
+    <string name="text_with_underline"><u>Masuk</u></string>
+    <string name="text_with_underline1"><u>Daftar</u></string>
+    <string-array name="jenis_kelamin">
+        <item>Pilih Jenis Kelamin</item>
+        <item>L</item>
+        <item>P</item>
+    </string-array>
+</resources>

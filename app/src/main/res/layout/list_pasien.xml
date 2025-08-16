@@ -1,0 +1,129 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <!-- CardView untuk Data Pasien -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cvpasien"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="6dp"
+        app:cardBackgroundColor="#FFFFFF">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Nama -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nama:"
+                android:textColor="#555555"
+                android:textSize="14sp"
+                android:layout_marginBottom="2dp" />
+            <TextView
+                android:id="@+id/listnama"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Derathya"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:textStyle="bold" />
+
+            <!-- Jenis Kelamin -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Jenis Kelamin:"
+                android:textColor="#555555"
+                android:textSize="14sp"
+                android:layout_marginBottom="2dp" />
+            <TextView
+                android:id="@+id/jkpasien"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="P"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Tanggal Lahir -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tanggal Lahir:"
+                android:textColor="#555555"
+                android:textSize="14sp"
+                android:layout_marginBottom="2dp" />
+            <TextView
+                android:id="@+id/tglpasien"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="04/10/2009"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Alamat -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Alamat:"
+                android:textColor="#555555"
+                android:textSize="14sp"
+                android:layout_marginBottom="2dp" />
+            <TextView
+                android:id="@+id/almtpasien"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Jln Sungai Andai"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- No. Telp -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No. Telp:"
+                android:textColor="#555555"
+                android:textSize="14sp"
+                android:layout_marginBottom="2dp" />
+            <TextView
+                android:id="@+id/telppasien"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0897654322"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Tanggal Daftar -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tanggal Daftar:"
+                android:textColor="#555555"
+                android:textSize="14sp"
+                android:layout_marginBottom="2dp" />
+            <TextView
+                android:id="@+id/daftarpasien"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="24/11/2024"
+                android:textColor="#000000"
+                android:textSize="16sp" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>
