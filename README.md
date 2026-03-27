@@ -11,7 +11,8 @@ This project is developed using Android Studio as part of my learning journey in
 The application focuses on basic hospital administration features such as managing patient data  
 and supporting simple workflows.  
 
-Designed to be **clear, structured, and beginner-friendly**.  
+Designed to be **clear, structured, and beginner-friendly**,  
+while improving understanding of real-world system structure.  
 
 ---
 
@@ -40,6 +41,13 @@ Designed to be **clear, structured, and beginner-friendly**.
 - Implementing CRUD with SQLite  
 - Designing UI using XML  
 - Improving logic and problem-solving  
+
+---
+
+## ⚠️ Current Status  
+
+This project is still in development.  
+Some features may not work perfectly and there may be bugs.  
 
 ---
 
