@@ -1,47 +1,50 @@
-# 🏥 administrasi-rs-test  
+# 🏥 Administrasi RS App  
 
-> ✨ An Android project... but make it skena.  
-> Not your typical boring hospital admin app – this one’s got a lil vibe™.  
+> A simple Android-based hospital administration system  
+> built as a learning project with a clean and functional approach.  
 
 ---
 
 ## 📱 About  
-This repository is me vibin’ with Android Studio,  
-building an **administration system for hospitals (RS)** but without  
-the usual corporate dryness.  
-Think: functionality + soul + late-night energy.  
+
+This project is developed using Android Studio as part of my learning journey in mobile development.  
+The application focuses on basic hospital administration features such as managing patient data  
+and supporting simple workflows.  
+
+Designed to be **clear, structured, and beginner-friendly**.  
 
 ---
 
 ## 🎨 Tech Stack  
-- ☕ Java (yeah, still alive & kicking)  
-- ⚡ Gradle (the real MVP behind the chaos)  
-- 🤖 Android Studio IDE  
+
+- ☕ Java  
+- 🤖 Android Studio  
+- ⚡ Gradle  
+- 🧾 XML (UI Layout)  
+- 🗄️ SQLite (Local Database)  
 
 ---
 
-## 🪩 Vibes
+## ✨ Features  
 
-Made with:
-
-* way too much ☕ coffee,
-* late-night playlists 🎶,
-* and a dash of existential dread 🌌.
-
-This ain’t just code, it’s a mood.
+- 📋 Patient data management (CRUD)  
+- 🏥 Basic hospital administration system  
+- 💾 Local data storage using SQLite  
+- 🧑‍⚕️ Simple and easy-to-use interface  
 
 ---
 
-## 📸 Screenshots (soon™)
+## 🚀 Learning Goals  
 
-*(Insert aesthetic screenshots here when I’m not too lazy lol)*
+- Understanding Android project structure  
+- Implementing CRUD with SQLite  
+- Designing UI using XML  
+- Improving logic and problem-solving  
 
 ---
 
-## 🌌 Author
+## 🌐 Author  
 
-Created by [@fudzah31](https://github.com/fudzah31)
+Created by [@fudzah31](https://github.com/fudzah31)  
 
-> just another skena soul coding under neon lights.
-
-```
+> learning step by step, building real things.
